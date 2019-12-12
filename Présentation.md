@@ -1,0 +1,1 @@
+Le projet AndApp a pour objectif de proposer aux étudiants et aux professeurs de l'ENSTA une application Android leur permettant de gérer leur calendrier scolaire.
