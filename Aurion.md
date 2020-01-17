@@ -1,1 +1,1 @@
-Aurion est site qui met à disposition les emplois du temps de tout les étudiants de l'ENSTA.
+Aurion est le site qui met à disposition les emplois du temps de tout les étudiants de l'ENSTA.
