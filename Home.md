@@ -1,5 +1,7 @@
 # **Welcome to the ANDAPP wiki!**
 
+Bonjour, à travers cette page, vous pourrez vous diriger vers la section de votre choix.
+
 **Table of contents**
 
 1. [Présentation](https://github.com/calvezer/ANDAPP/wiki/1.-Présentation)
