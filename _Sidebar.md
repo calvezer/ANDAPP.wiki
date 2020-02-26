@@ -1,1 +1,1 @@
-Ervin & Théo | ANDAPP
+ANDAPP
